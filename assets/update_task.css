@@ -1,0 +1,221 @@
+    body {
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .navbar-brand {
+      font-weight: bold;
+      font-size: 1.5rem;
+      color: #0d6efd !important;
+    }
+
+    .navbar-brand img {
+      margin-right: 10px;
+    }
+
+    .main-content {
+      flex: 1;
+      padding-top: 20px;
+    }
+
+    .footer {
+      background-color: #f8f9fa;
+      border-top: 1px solid #dee2e6;
+      padding: 2rem 0;
+      margin-top: auto;
+    }
+
+    .footer-brand {
+      font-weight: bold;
+      color: #0d6efd;
+      font-size: 1.25rem;
+      margin-bottom: 1rem;
+    }
+
+    .footer-links a {
+      color: #6c757d;
+      text-decoration: none;
+      margin-bottom: 0.5rem;
+      display: block;
+      transition: color 0.3s ease;
+    }
+
+    .footer-links a:hover {
+      color: #0d6efd;
+    }
+
+    .social-links a {
+      color: #6c757d;
+      font-size: 1.5rem;
+      margin-right: 1rem;
+      transition: color 0.3s ease;
+    }
+
+    .social-links a:hover {
+      color: #0d6efd;
+    }
+
+    .copyright {
+      border-top: 1px solid #dee2e6;
+      padding-top: 1rem;
+      margin-top: 2rem;
+      text-align: center;
+      color: #6c757d;
+    }
+
+    .form-container {
+      background: white;
+      border-radius: 12px;
+      box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+      padding: 2rem;
+      max-width: 600px;
+      margin: 0 auto;
+    }
+
+    .page-header {
+      background: linear-gradient(135deg, #fd7e14 0%, #e67e22 100%);
+      color: white;
+      padding: 2rem 0;
+      margin-bottom: 2rem;
+    }
+
+    .form-label {
+      font-weight: 600;
+      color: #495057;
+    }
+
+    .form-control {
+      border: 2px solid #e9ecef;
+      border-radius: 8px;
+      padding: 0.75rem;
+      transition: border-color 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .form-control:focus {
+      border-color: #0d6efd;
+      box-shadow: 0 0 0 0.2rem rgba(13, 110, 253, 0.25);
+    }
+
+    .btn {
+      border-radius: 8px;
+      padding: 0.75rem 1.5rem;
+      font-weight: 500;
+      transition: all 0.3s ease;
+    }
+
+    .btn-primary {
+      background: linear-gradient(135deg, #0d6efd 0%, #0b5ed7 100%);
+      border: none;
+    }
+
+    .btn-primary:hover:not(:disabled) {
+      transform: translateY(-2px);
+      box-shadow: 0 4px 8px rgba(13, 110, 253, 0.3);
+    }
+
+    .btn-secondary {
+      background: #6c757d;
+      border: none;
+    }
+
+    .btn-secondary:hover {
+      background: #5a6268;
+      transform: translateY(-2px);
+      box-shadow: 0 4px 8px rgba(108, 117, 125, 0.3);
+    }
+
+    .task-icon {
+      font-size: 3rem;
+      color: #fd7e14;
+      margin-bottom: 1rem;
+    }
+
+    .breadcrumb {
+      background: transparent;
+      padding: 0;
+      margin-bottom: 1rem;
+    }
+
+    .breadcrumb-item a {
+      color: #0d6efd;
+      text-decoration: none;
+    }
+
+    .breadcrumb-item a:hover {
+      text-decoration: underline;
+    }
+
+    .task-info-badge {
+      background: linear-gradient(135deg, #e3f2fd 0%, #f3e5f5 100%);
+      border: 1px solid #e1f5fe;
+      border-radius: 8px;
+      padding: 1rem;
+      margin-bottom: 2rem;
+    }
+
+    .task-info-badge h6 {
+      color: #1565c0;
+      margin-bottom: 0.5rem;
+    }
+
+    .task-info-badge small {
+      color: #666;
+    }
+
+    /* ================= ALERT MESSAGES ================= */
+
+    .error-message,
+    .success-message,
+    .warning-message {
+      position: fixed;
+      top: 20px;
+      right: 50%;
+      transform: translateX(50%);
+      min-width: 300px;
+      max-width: 90%;
+      padding: 16px 20px;
+      border-radius: 12px;
+      font-size: 15px;
+      font-weight: 600;
+      text-align: center;
+      box-shadow: 0 15px 40px rgba(0, 0, 0, .15);
+      z-index: 9999;
+      opacity: 0;
+      animation: notify 4.5s ease-in-out forwards;
+    }
+
+    .error-message {
+      background: linear-gradient(135deg, #ff2d2d, #c92a2a);
+      color: #fff;
+    }
+
+    .success-message {
+      background: linear-gradient(135deg, #fdd835, #f57f17);
+    }
+
+    .warning-message {
+      background: linear-gradient(135deg, #ff9800, #f57c00);
+      color: #fff;
+    }
+
+    @keyframes notify {
+      0% {
+        opacity: 0;
+        transform: translate(50%, -30px) scale(.95);
+      }
+
+      10% {
+        opacity: 1;
+        transform: translate(50%, 0) scale(1);
+      }
+
+      85% {
+        opacity: 1;
+      }
+
+      100% {
+        opacity: 0;
+        transform: translate(50%, -30px) scale(.95);
+      }
+    }
